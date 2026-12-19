@@ -1,0 +1,24 @@
+column,definition,type,filled_rows,fill_rate_pct
+rpo_id,RPO internal entity ID (unique key in this file),integer,658636,100.00
+ico,"IČO organisation identification number, as published (8-9 digits where present; empty where the source states none)",string,656710,99.71
+name,"Registered name, Slovak as published",string,658636,100.00
+legal_form_code,Legal-form code (RPO code list),string,658636,100.00
+legal_form_sk,"Legal form, Slovak as published",string,658636,100.00
+legal_form_en,"Legal form, English translation by TEMANASHI",string,658636,100.00
+established,Establishment / registration date as published (source anomalies disclosed in validation report),date YYYY-MM-DD,658636,100.00
+terminated,Termination date where the entity has ceased; empty if not terminated,date YYYY-MM-DD,151015,22.93
+active,"1 if not terminated in the snapshot, 0 if terminated",0/1,658636,100.00
+legal_status_sk,"Legal status, Slovak, where published",string,164431,24.97
+municipality,Municipality / city part as published (Bratislava and Košice city parts appear as separate values; not aggregated),string,658636,100.00
+municipality_code,Municipality code where published,string,555184,84.29
+postal_code,Postal code where published (street address removed by design),string,642057,97.48
+country_code,Country code as published (703 = Slovakia in the source code list; other values are foreign-seat entities),string,658636,100.00
+source_register_sk,"Source register name, Slovak as published",string,658636,100.00
+registration_office,Registration office / court as published,string,658636,100.00
+registration_number,Registration number within the source register as published,string,658636,100.00
+nace_code,SK NACE main-activity code (4 digits) where published,string,511810,77.71
+nace_sk,"SK NACE activity name, Slovak as published (no English activity name is included)",string,511810,77.71
+esa2010_code,ESA 2010 sector code where published,string,557182,84.60
+registered_capital,"Registered capital amount where published (not paid-in capital, not assets)",number,532793,80.89
+registered_capital_currency,Currency of registered_capital where present,string,532793,80.89
+contains_inconsistency,Source flag: 1 if the RPO record is marked as containing an inconsistency,0/1,658636,100.00
